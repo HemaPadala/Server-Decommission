@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=7767000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>server_decommission</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"77e71be4-6e10-4234-a3f2-4046876435ad":["requested_item"],"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["parent"]},"attributes":{"default_search_field":"number"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.select_server","label":"1 - Get Catalog Variables➛select_server","reference":"cmdb_ci_server","reference_display":"Server","type":"reference","base_type":"reference","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["short_description"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.requested_by","label":"1 - Get Catalog Variables➛requested_by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["requested_by"]},"attributes":{"catalogType":"31","catalogTypeLabel":"Requested For"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.select_server.name","label":"1 - Get Catalog Variables➛select_server➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci_server","column_name":"name","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["short_description"]}}]</label_cache>
+        <master_snapshot>78e54ebfc3933210823912f1b401314b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Server Decommission</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>09e58ebfc3933210823912f1b4013102</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cc75867fc3933210823912f1b4013174</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Server Decommission</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name>sys_hub_flow_cc75867fc3933210823912f1b4013174</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:54</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>4513a6bfc3973210823912f1b401314c</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=cc75867fc3933210823912f1b4013174"/>
+    <sys_variable_value action="delete_multiple" query="document_key=cc75867fc3933210823912f1b4013174"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>09e58ebfc3933210823912f1b4013102</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:53:17</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=cc75867fc3933210823912f1b4013174"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=cc75867fc3933210823912f1b4013174^sys_idNOT INc075867fc3933210823912f1b401317b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>cc75867fc3933210823912f1b4013174</id>
+        <name>Server Decommission</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:25</sys_created_on>
+        <sys_id>c075867fc3933210823912f1b401317b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:45:25</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c075867fc3933210823912f1b401317b"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=cc75867fc3933210823912f1b4013174^sys_idNOT IN9185ca7fc3933210823912f1b40131b3,e185ca7fc3933210823912f1b40131e6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Server Decommission">cc75867fc3933210823912f1b4013174</model>
+        <model_id>cc75867fc3933210823912f1b4013174</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cc75867fc3933210823912f1b4013174</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:46</sys_created_on>
+        <sys_id>9185ca7fc3933210823912f1b40131b3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:47:21</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9185ca7fc3933210823912f1b40131b3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Server Decommission">cc75867fc3933210823912f1b4013174</model>
+        <model_id>cc75867fc3933210823912f1b4013174</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cc75867fc3933210823912f1b4013174</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:47</sys_created_on>
+        <sys_id>e185ca7fc3933210823912f1b40131e6</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e185ca7fc3933210823912f1b40131e6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=cc75867fc3933210823912f1b4013174^sys_idNOT IN8985ca7fc3933210823912f1b401311f"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Server Decommission">cc75867fc3933210823912f1b4013174</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:45</sys_created_on>
+        <sys_id>8985ca7fc3933210823912f1b401311f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:53:15</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TTW/bMAz9K4FOG5CDk6zNktswoECAbgWarpdiMGSJcoTJkifJbr2g/32kPxK3M4YB3U2iyMfHx6eHIzM8A8O27LaysyvjHmc7y+ZM2wjecnPXlICP4uC0AIx3h2sdIts+HJm656aihIyLH7l3lZWYpK5HmIowtZ2dM2bvJChemfiecncFzwmBznswICJItlXcBMDItzC+fdEhaJv3gef5iIByHv5O4GXGG9p+n7OCW8mj8805ybviDorS8AinoPMSPNsukmTOaiK6b8JOdl0tL6i/r2xKDFNNstf9NHiUOiBYc3+OiIM20oNF5ZFCyT0iRMI/vnrS1OIy2SRivdys18tktUoSdZEpoYRYf1wkl4uLDQJOr36SWHzlg/Fk8BTBypFgf6rjgcsba86BAxqsm6rgT0H/QvAPCeUpwDFEP/HpmvZqDEIQi9A60Py71eopr/aDJGSmKawXrqmnzDZIQb7ou33+/wQXbya4JIKddDdl1A7Nwla0Wp4ZqglN6BbuQWBJGr3OcyzEImeqwn6d8kXPfuTSKuC2oCRH0IqH77E/uMfbYZ1X2raU+kfjBDenG4/YOasi6XdkXNYcK8jR0WOP59YV6c+KKtp/MvRK24koIQivy/hJRF3D6dP+BvLQA67rBAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=cc75867fc3933210823912f1b4013174^sys_idNOT IN0f850ab7c3133210823912f1b40131ed,72a58a7fc3933210823912f1b40131b7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Server Decommission">cc75867fc3933210823912f1b4013174</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:53</sys_created_on>
+        <sys_id>0f850ab7c3133210823912f1b40131ed</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-03-05 10:05:13</sys_updated_on>
+        <ui_id>77e71be4-6e10-4234-a3f2-4046876435ad</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Vy27bMBD8FYNnwdAjtWPf2gQBCrQNEBe5BAVBkSubKPUISdlxDf97lxJlK07jOEAToD1queTOzu6M7jZECjIlaRamLGEpT6IwSsIwPj+L0lGSRrFIGAAjASlYDpip4b4GY0FQaSHH+JKp2h1sNjPQS8lhcMEsU+WcRkOf3KRut5gspKkUW9/6OxjhC6mEhoJM734EpGIay1jQZLo5ODoVp2IpKEyd1WkuLQId3LQojvRg11UbzwDrcfChL/6pm1681MKhCwMCDxYKAQgrY8pAQHJWCGZLvSZTq2sMaGDiulDrXcZCFrZtO2cPRv7Cokkc9OpOieEU4XXAdifUM9eg8egHn9uk7BIJn2FJbmu9o7XEUZiWOgEZq5W96MfahOvKyrJor1iWqu52qeq8+NayRXYP9MZWG4QElSPAteT7y2aLcrVj60oWDVf+UJWcqV4qMM0XVxKUG2xR5ynmBoRZq2VaW4dzQ0BBjgVozqpKFnNa6XIpm0cRYz6cK/wYZqpcIRgj58WQcdfQEOfAhlcYv2zCt0xL191XfKapUuJUqNBlVfmm3cDINiBmbS4UM2bfO46A3tcOecuE75m2tLkrXMvKfsTCS/DtbYNOV+mxfc2i/U7iKHG+Fij36jmQFx/HAj7EGU9Eko6i8DxOJlGcRekZPhyN+FNxOTmCHlwCMpVLY9ygX623l/F3evvuG+jk32ynGaAmBh39gxlY83LLr1dj9GZqtBQ34hFAQ/FhuvQtUdO29CehvkzEf6FcV+u9dCsNumNe4s40PdP+rBoJoxyxEZyKg7gPLrAe1XVhZQ60kRSVBS0rs5Swejv5j4/LZ7zXQrdh3V6ZnvQBEjGaPCd9MZ66tcRmHIO0gFUgkomIJ6NnLpyJwwtPveM9Sr7OiU6gsnOiTne3PS6P0OztxqjaLNKa/wR7YDgzdzL41B15z4mPe46PnGI6URyG4WPfecZR/lXLeGwOKOIMfR+5288BdwIaJklzBYu+lYWcZAW4dAVXNWbmSIXUWGUH1Vn3Ls1R0wMBmq50W2mXUmm8g79iNCUF3DZNdl5V1pp7L8PooUb+niH9+A08nsuR6QsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0f850ab7c3133210823912f1b40131ed"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Server Decommission">cc75867fc3933210823912f1b4013174</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:46:26</sys_created_on>
+        <sys_id>72a58a7fc3933210823912f1b40131b7</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-03-05 10:05:13</sys_updated_on>
+        <ui_id>b1a46d17-a0c4-47ae-80f6-5b5687a0beed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91VTW/bMAz9K4HOjmHHrpPmNqTIaWuBZsilawXZomMB8kclOa0X5L+PsuU06FpsBXbpchMfSb33QtF3ByI4WZIkhODiMkyyKIyiWRDMFnGYJlEaznjEAGLikYqVgJmGpRJof/DInsnWBrOCVTugCh5b0AYBLnQjWbd1+KrHJ7cnPCuE5Aoqsry790jDFPYzoMjy8Ar6W3aSpSAx9bul9w5b0zVvxr6e106uB6BW3PIJPALPBioOSCRnUoNHSlZxZmrVkaVRLQYUMH5Tye6UUYjKYENic5+1+InXLgKblwMqy2DATkfq7BrC+RUzbIOdM9Mql5oVtchAD55wyFkrzeo8NiTcNEbU1VDSy3TVtWzL6nqwhJwajP8ORlqNJKCxOi1zJyPfFPXT7chyLareEgfKOmPydGLGKJG2xvI5EJBQYiNasqYR1Y42qt6Lvhi5lP5O4sHPZf2El2qxq3yWWeI+2sr8Ncav+vCWKWFVfMM2WHz0iO70SjKtX7SgifSxtUwGZU4DHWywJZkSjfmCF+zB0T1649hzCC7fHawwfRmkftL12cjrolbG0u/bI/kfbRBE/HCYz2EephBPEwiDaTyL4imL8tk0DuJkMU/i6IJxX6NDmaEa1B6Ub+84Hh/c8wFO0+5D3c4LsQ8+J3Rg7LDBO3A0Jiv0VtY7Go7pVBgoj8ffX+v/JO2Di+bP8zAumrUAyfUbAzJuGSjRUwN0GJhXm8aBk60D3bYJ/9W2CZOg/32inTOI+/Qr5+zr8s7yuf8FhO8PinUHAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=72a58a7fc3933210823912f1b40131b7"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=cc75867fc3933210823912f1b4013174"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cc75867fc3933210823912f1b4013174</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:47</sys_created_on>
+        <sys_id>2185ca7fc3933210823912f1b40131f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:45:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cc75867fc3933210823912f1b4013174</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:45:47</sys_created_on>
+        <sys_id>6985ca7fc3933210823912f1b40131e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:45:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cc75867fc3933210823912f1b4013174"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cc75867fc3933210823912f1b4013174"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>server_decommission</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"77e71be4-6e10-4234-a3f2-4046876435ad":["requested_item"],"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["parent"]},"attributes":{"default_search_field":"number"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.select_server","label":"1 - Get Catalog Variables➛select_server","reference":"cmdb_ci_server","reference_display":"Server","type":"reference","base_type":"reference","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["short_description"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.requested_by","label":"1 - Get Catalog Variables➛requested_by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["requested_by"]},"attributes":{"catalogType":"31","catalogTypeLabel":"Requested For"}},{"name":"77e71be4-6e10-4234-a3f2-4046876435ad.select_server.name","label":"1 - Get Catalog Variables➛select_server➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci_server","column_name":"name","usedInstances":{"b1a46d17-a0c4-47ae-80f6-5b5687a0beed":["short_description"]}}]</label_cache>
+        <master>true</master>
+        <name>Server Decommission</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Server Decommission">cc75867fc3933210823912f1b4013174</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>78e54ebfc3933210823912f1b401314b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:54</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=78e54ebfc3933210823912f1b401314b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=78e54ebfc3933210823912f1b401314b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=78e54ebfc3933210823912f1b401314b^sys_idNOT INb8e54ebfc3933210823912f1b401314d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>78e54ebfc3933210823912f1b401314b</id>
+        <name>Server Decommission</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:22</sys_created_on>
+        <sys_id>b8e54ebfc3933210823912f1b401314d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:47:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b8e54ebfc3933210823912f1b401314d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=78e54ebfc3933210823912f1b401314b^sys_idNOT IN38e54ebfc3933210823912f1b40131a5,b8e54ebfc3933210823912f1b4013168"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Server Decommission">78e54ebfc3933210823912f1b401314b</model>
+        <model_id>78e54ebfc3933210823912f1b401314b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_78e54ebfc3933210823912f1b401314b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>38e54ebfc3933210823912f1b40131a5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=38e54ebfc3933210823912f1b40131a5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Server Decommission">78e54ebfc3933210823912f1b401314b</model>
+        <model_id>78e54ebfc3933210823912f1b401314b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_78e54ebfc3933210823912f1b401314b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:22</sys_created_on>
+        <sys_id>b8e54ebfc3933210823912f1b4013168</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b8e54ebfc3933210823912f1b4013168"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=78e54ebfc3933210823912f1b401314b^sys_idNOT INfce54ebfc3933210823912f1b40131ed"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Server Decommission">78e54ebfc3933210823912f1b401314b</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>fce54ebfc3933210823912f1b40131ed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:53:16</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TTW/bMAz9K4FOG5CDk6zNktswoECAbgWarpdiMGSJcoTJkifJbr2g/32kPxK3M4YB3U2iyMfHx6eHIzM8A8O27LaysyvjHmc7y+ZM2wjecnPXlICP4uC0AIx3h2sdIts+HJm656aihIyLH7l3lZWYpK5HmIowtZ2dM2bvJChemfiecncFzwmBznswICJItlXcBMDItzC+fdEhaJv3gef5iIByHv5O4GXGG9p+n7OCW8mj8805ybviDorS8AinoPMSPNsukmTOaiK6b8JOdl0tL6i/r2xKDFNNstf9NHiUOiBYc3+OiIM20oNF5ZFCyT0iRMI/vnrS1OIy2SRivdys18tktUoSdZEpoYRYf1wkl4uLDQJOr36SWHzlg/Fk8BTBypFgf6rjgcsba86BAxqsm6rgT0H/QvAPCeUpwDFEP/HpmvZqDEIQi9A60Py71eopr/aDJGSmKawXrqmnzDZIQb7ou33+/wQXbya4JIKddDdl1A7Nwla0Wp4ZqglN6BbuQWBJGr3OcyzEImeqwn6d8kXPfuTSKuC2oCRH0IqH77E/uMfbYZ1X2raU+kfjBDenG4/YOasi6XdkXNYcK8jR0WOP59YV6c+KKtp/MvRK24koIQivy/hJRF3D6dP+BvLQA67rBAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=78e54ebfc3933210823912f1b401314b^sys_idNOT INb0e54ebfc3933210823912f1b40131ec,f4e54ebfc3933210823912f1b40131ea"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Server Decommission">78e54ebfc3933210823912f1b401314b</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>b0e54ebfc3933210823912f1b40131ec</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:54</sys_updated_on>
+        <ui_id>b1a46d17-a0c4-47ae-80f6-5b5687a0beed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91VTW/bMAz9K4HOjmHHrpPmNqTIaWuBZsilawXZomMB8kclOa0X5L+PsuU06FpsBXbpchMfSb33QtF3ByI4WZIkhODiMkyyKIyiWRDMFnGYJlEaznjEAGLikYqVgJmGpRJof/DInsnWBrOCVTugCh5b0AYBLnQjWbd1+KrHJ7cnPCuE5Aoqsry790jDFPYzoMjy8Ar6W3aSpSAx9bul9w5b0zVvxr6e106uB6BW3PIJPALPBioOSCRnUoNHSlZxZmrVkaVRLQYUMH5Tye6UUYjKYENic5+1+InXLgKblwMqy2DATkfq7BrC+RUzbIOdM9Mql5oVtchAD55wyFkrzeo8NiTcNEbU1VDSy3TVtWzL6nqwhJwajP8ORlqNJKCxOi1zJyPfFPXT7chyLareEgfKOmPydGLGKJG2xvI5EJBQYiNasqYR1Y42qt6Lvhi5lP5O4sHPZf2El2qxq3yWWeI+2sr8Ncav+vCWKWFVfMM2WHz0iO70SjKtX7SgifSxtUwGZU4DHWywJZkSjfmCF+zB0T1649hzCC7fHawwfRmkftL12cjrolbG0u/bI/kfbRBE/HCYz2EephBPEwiDaTyL4imL8tk0DuJkMU/i6IJxX6NDmaEa1B6Ub+84Hh/c8wFO0+5D3c4LsQ8+J3Rg7LDBO3A0Jiv0VtY7Go7pVBgoj8ffX+v/JO2Di+bP8zAumrUAyfUbAzJuGSjRUwN0GJhXm8aBk60D3bYJ/9W2CZOg/32inTOI+/Qr5+zr8s7yuf8FhO8PinUHAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0e54ebfc3933210823912f1b40131ec"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Server Decommission">78e54ebfc3933210823912f1b401314b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>f4e54ebfc3933210823912f1b40131ea</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:47:23</sys_updated_on>
+        <ui_id>77e71be4-6e10-4234-a3f2-4046876435ad</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Vy27bMBD8FYNnwdAjtWPf2gQBCrQNEBe5BAVBkSubKPUISdlxDf97lxJlK07jOEAToD1queTOzu6M7jZECjIlaRamLGEpT6IwSsIwPj+L0lGSRrFIGAAjASlYDpip4b4GY0FQaSHH+JKp2h1sNjPQS8lhcMEsU+WcRkOf3KRut5gspKkUW9/6OxjhC6mEhoJM734EpGIay1jQZLo5ODoVp2IpKEyd1WkuLQId3LQojvRg11UbzwDrcfChL/6pm1681MKhCwMCDxYKAQgrY8pAQHJWCGZLvSZTq2sMaGDiulDrXcZCFrZtO2cPRv7Cokkc9OpOieEU4XXAdifUM9eg8egHn9uk7BIJn2FJbmu9o7XEUZiWOgEZq5W96MfahOvKyrJor1iWqu52qeq8+NayRXYP9MZWG4QElSPAteT7y2aLcrVj60oWDVf+UJWcqV4qMM0XVxKUG2xR5ynmBoRZq2VaW4dzQ0BBjgVozqpKFnNa6XIpm0cRYz6cK/wYZqpcIRgj58WQcdfQEOfAhlcYv2zCt0xL191XfKapUuJUqNBlVfmm3cDINiBmbS4UM2bfO46A3tcOecuE75m2tLkrXMvKfsTCS/DtbYNOV+mxfc2i/U7iKHG+Fij36jmQFx/HAj7EGU9Eko6i8DxOJlGcRekZPhyN+FNxOTmCHlwCMpVLY9ygX623l/F3evvuG+jk32ynGaAmBh39gxlY83LLr1dj9GZqtBQ34hFAQ/FhuvQtUdO29CehvkzEf6FcV+u9dCsNumNe4s40PdP+rBoJoxyxEZyKg7gPLrAe1XVhZQ60kRSVBS0rs5Swejv5j4/LZ7zXQrdh3V6ZnvQBEjGaPCd9MZ66tcRmHIO0gFUgkomIJ6NnLpyJwwtPveM9Sr7OiU6gsnOiTne3PS6P0OztxqjaLNKa/wR7YDgzdzL41B15z4mPe46PnGI6URyG4WPfecZR/lXLeGwOKOIMfR+5288BdwIaJklzBYu+lYWcZAW4dAVXNWbmSIXUWGUH1Vn3Ls1R0wMBmq50W2mXUmm8g79iNCUF3DZNdl5V1pp7L8PooUb+niH9+A08nsuR6QsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f4e54ebfc3933210823912f1b40131ea"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=78e54ebfc3933210823912f1b401314b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_78e54ebfc3933210823912f1b401314b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>3ce54ebfc3933210823912f1b40131a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:47:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_78e54ebfc3933210823912f1b401314b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_id>f8e54ebfc3933210823912f1b40131d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 07:47:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_78e54ebfc3933210823912f1b401314b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_78e54ebfc3933210823912f1b401314b"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>cc75867fc3933210823912f1b4013174</sys_id>
+        <latest_snapshot>78e54ebfc3933210823912f1b401314b</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch5-12-17-2025_01-05-2026_2218.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=cc75867fc3933210823912f1b4013174^sys_idNOT IN09e58ebfc3933210823912f1b4013103"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"09e58ebfc3933210823912f1b4013103","name":"plan","plan_signature":null}}</plan>
+        <plan_id>cc75867fc3933210823912f1b4013174</plan_id>
+        <snapshot>3f652237c3d73210823912f1b4013177</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 07:47:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>09e58ebfc3933210823912f1b4013103</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 09:54:54</sys_updated_on>
+        <trigger display_value="">09e58ebfc3933210823912f1b4013102</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=cc75867fc3933210823912f1b4013174"/>
+</record_update>

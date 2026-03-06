@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="970fa163c317b610823912f1b4013177" extends="sys_import_set_row" label="Server Decommission" max_length="40" name="x_1912891_server_0_server_decommission" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Select Server" label="Select Server" max_length="40" name="u_select_server" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Would you like to decommission?" label="Would you like to decommission?" max_length="40" name="u_would_you_li__decommission_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Requested By" label="Requested By" max_length="40" name="u_requested_by" type="string"/>
+    </element>
+</database>

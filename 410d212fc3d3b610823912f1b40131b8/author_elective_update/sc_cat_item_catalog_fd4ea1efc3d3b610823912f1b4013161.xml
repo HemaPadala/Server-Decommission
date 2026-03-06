@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Server Decommission">c72de52fc3d3b610823912f1b401316c</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 11:25:45</sys_created_on>
+        <sys_id>fd4ea1efc3d3b610823912f1b4013161</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Server Decommission</sys_name>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_fd4ea1efc3d3b610823912f1b4013161</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 11:25:45</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</application>
+        <file_path/>
+        <instance_id>45a037361b428e10a43dcb7b234bcbb6</instance_id>
+        <instance_name>dev269203</instance_name>
+        <name>sc_cat_item_catalog_fd4ea1efc3d3b610823912f1b4013161</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Server Decommission">c72de52fc3d3b610823912f1b401316c</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-04 11:25:45</sys_created_on><sys_id>fd4ea1efc3d3b610823912f1b4013161</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Server Decommission</sys_name><sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package><sys_policy/><sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope><sys_update_name>sc_cat_item_catalog_fd4ea1efc3d3b610823912f1b4013161</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-04 11:25:45</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>-448111325</payload_hash>
+        <record_name>Service Catalog.Server Decommission</record_name>
+        <reverted_from/>
+        <source>450d212fc3d3b610823912f1b40131c0</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 11:25:45</sys_created_on>
+        <sys_id>f54ea1efc3d3b610823912f1b4013168</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cb898c4ba0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 11:25:45</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>b14ea1efadd3b610c04b4b517c71d967</update_guid>
+        <update_guid_history>b14ea1efadd3b610c04b4b517c71d967:-448111325</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Server Decommission">3e4ee1efc3d3b610823912f1b4013112</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 11:25:49</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>3509149595584da99784eb5c8e7776c1</sys_id>
+        <sys_metadata>fd4ea1efc3d3b610823912f1b4013161</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Server Decommission</sys_name>
+        <sys_package display_value="Server Decommission" source="x_1912891_server_0">410d212fc3d3b610823912f1b40131b8</sys_package>
+        <sys_parent display_value="Server Decommission">c72de52fc3d3b610823912f1b401316c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Server Decommission">410d212fc3d3b610823912f1b40131b8</sys_scope>
+        <sys_scope_delete display_value="">d26db9d2d86d48c297ca9cd98a1761f1</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_fd4ea1efc3d3b610823912f1b4013161</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_fd4ea1efc3d3b610823912f1b4013161">f54ea1efc3d3b610823912f1b4013168</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 11:25:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
